@@ -1,0 +1,9 @@
+{
+  "name": "Token Ring",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "description": "Put a coloured ring with curved text around a token.",
+  "author": "Me",
+  "icon": "/icon.svg",
+  "background_url": "/background.html"
+}
