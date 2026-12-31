@@ -1,0 +1,1 @@
+import{n as e,t}from"./shared2.js";e.onReady(()=>{e.contextMenu.create({id:`${t}/menu`,icons:[{icon:`/RPGT/icon.svg`,label:`Token Ring`,filter:{permissions:[`UPDATE`],every:[{key:`type`,value:`IMAGE`}],some:[{key:`layer`,value:`CHARACTER`,coordinator:`||`},{key:`layer`,value:`MOUNT`,coordinator:`||`},{key:`layer`,value:`PROP`}]}}],embed:{url:`/RPGT/embed.html`,height:250}})});
